@@ -1,0 +1,29 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: loja_web
+      POSTGRES_USER: loja
+      POSTGRES_PASSWORD: loja123
+    volumes:
+      - loja_dados:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U loja -d loja_web"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  web:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/loja_web
+      DB_USER: loja
+      DB_PASSWORD: loja123
+    ports: ["8080:8080"]
+    volumes:
+      - .:/workspaces/${localWorkspaceFolderBasename}:cached
+volumes:
+  loja_dados:

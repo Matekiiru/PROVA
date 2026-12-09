@@ -1,0 +1,10 @@
+</main>
+<footer>
+    <div class="container">
+        <p>Programação para Web I</p>
+        <p>Aplicação iniciada em: ${applicationScope.inicioAplicacao}</p>
+        <p>Sessões ativas: ${applicationScope.sessoesAtivas}</p>
+    </div>
+</footer>
+</body>
+</html>

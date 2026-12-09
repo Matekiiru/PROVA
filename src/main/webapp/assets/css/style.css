@@ -1,0 +1,11 @@
+body{margin:0;font-family:Arial,sans-serif;background:#f4f6f8;color:#222}
+.container{max-width:900px;margin:0 auto;padding:0 16px}
+.topo{background:#1f3a5f;color:#fff}
+.topo-conteudo{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.menu{display:flex;gap:16px;align-items:center}.menu a{color:#fff;text-decoration:none}.menu form{margin:0}
+.secao{padding-top:24px;padding-bottom:24px}
+.card{background:#fff;border-radius:8px;padding:16px;margin-bottom:16px;box-shadow:0 1px 4px #0002;overflow-x:auto}
+table{width:100%;border-collapse:collapse}th,td{padding:8px;border-bottom:1px solid #ddd;text-align:left}
+.btn{border:0;border-radius:4px;padding:8px 14px;cursor:pointer;text-decoration:none;display:inline-block;background:#ddd;color:#222}
+.btn-primario{background:#2563eb;color:#fff}.erro{color:#b00020}
+footer{border-top:1px solid #ccc;padding:16px 0;font-size:14px}
