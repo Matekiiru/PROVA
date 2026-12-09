@@ -1,6 +1,6 @@
 # Loja Web
 
-**Aluno:** (preencha seu nome)
+**Aluno:** Matheus de Lima Burin
 
 E-commerce em Java EE 8 (Servlets, JSP, Filters, Listeners) com PostgreSQL.
 
